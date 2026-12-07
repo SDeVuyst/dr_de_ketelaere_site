@@ -1,356 +1,619 @@
-$BACKGROUND_COLOR: hsl(0, 0%, 96%);
-$ACCENT_COLOR: #383736;
+/* Plain CSS (valid SCSS): main.css is a straight copy of this file. */
+
+:root {
+    --cream: #fdf8f1;
+    --paper: #ffffff;
+    --ink: #2e2a27;
+    --muted: #5c544d;
+    --line: #efe4d4;
+    --berry: #a3313d;      /* the snail's doctor bag */
+    --berry-dark: #862631;
+    --sun: #d9a441;        /* the giraffe */
+    --sun-soft: #fbefd2;
+    --sky: #7fb6ca;        /* the stethoscope */
+    --sky-soft: #e5f1f5;
+    --shadow: 0 24px 48px -28px rgba(46, 42, 39, 0.5);
+    --radius: 28px;
+    --font-head: "Fredoka", "Nunito", system-ui, sans-serif;
+    --font-body: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 96px;
+    -webkit-text-size-adjust: 100%;
 }
 
 body {
-    background-color: $BACKGROUND_COLOR;
+    margin: 0;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
-    // overflow-x: hidden;
-    font-family: "Noto Sans JP", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: 400;
-    font-style: normal;
-    width: 100%;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 1.0625rem;
+    line-height: 1.75;
+    overflow-x: hidden;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
 }
 
 a {
-    color: inherit !important;
-}
-
-footer {
-    position: relative;
-    overflow: hidden;
-    border-top: 1px solid grey;
-    margin-top: auto;
-    background-color: $BACKGROUND_COLOR !important;
-}
-
-.navbar {
-    background-color: #fafafa !important;
-    padding: 1.5em;
-}
-.col {
-    text-align: justify;
-}
-
-#google-map {
-    position: relative;
-    overflow: hidden;
-    width: 100%;
-    padding-top: 56.25%;
-    margin: 0 auto;
-    float: left;
-    text-align: center;
-}
-
-#map {
-    padding-bottom: 3em !important;
-}
-
-#google-map iframe {
-    position: absolute;
-    top: 0;
-    left: 0;
-    bottom: 0;
-    right: 0;
-    width: 80%;
-    height: 100%;
-    display: block;
-    margin: 0 auto;
-}
-
-.row {
-    margin: 5% 10%;
-}
-
-hr {
-    width: 70%;
-}
-
-#afspraakbutton.hide_button {
-    border: none;
-    background: none;
-}
-
-.full-width {
-    width: 100% !important;
-    margin: auto 0;
-}
-
-
-.btnAfspraak {
-    position: relative;
-    padding: 1em; 
-    padding-left: 1.2em !important;
-    padding-right: 1.2em !important;
-    
-    margin-left: 2em;
+    color: var(--berry);
     font-weight: 700;
-    font-size: 15px;
-    letter-spacing: 2px;
-    color: whitesmoke;
-    border: 2px $ACCENT_COLOR solid;
-    border-radius: 4px;
-    text-transform: uppercase;
-    outline: 0;
-    overflow:hidden;
-    background: $ACCENT_COLOR;
-    z-index: 2;
-    cursor: pointer;
-    transition:         0.08s ease-in;
-    -o-transition:      0.08s ease-in;
-    -ms-transition:     0.08s ease-in;
-    -moz-transition:    0.08s ease-in;
-    -webkit-transition: 0.08s ease-in;
-
-    :hover {
-        color: $ACCENT_COLOR !important;
-    }
-
-    :before {
-        content: "";
-        position: absolute;
-        background: $BACKGROUND_COLOR;
-        bottom: 0;
-        left: 0;
-        right: 0;
-        top: 100%;
-        z-index: -1;
-        -webkit-transition: top 0.09s ease-in;
-    }
-
-    :hover:before {
-        top: 0;
-    }
-
-    > a {
-        text-decoration: none;
-    }
-
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+    text-decoration-color: rgba(163, 49, 61, 0.35);
+    transition: color 0.2s ease, text-decoration-color 0.2s ease;
 }
 
-.img-fluid {
-    margin-right: 5rem;
-    margin-bottom: 2rem;
+a:hover {
+    color: var(--berry-dark);
+    text-decoration-color: currentColor;
 }
 
-.col-md > p {
-    margin-bottom: 2rem;
-    font-size: large;
-    text-align: justify;
-    text-justify: inter-word;
-}
-
-.title {
-    padding-bottom: 0.5em !important;
-}
-
-
-
-@media screen  and (max-width:991px) {
-    p {
-        text-align: justify-end;
-    }
-
-    
-}
-
-@media screen  and (max-width:767px) {
-    .title {
-        text-align: center !important;
-    }
-}
-
-@media only screen and (min-width: 992px) {
-    
-    .textcol {
-        padding-left: 5em;
-        padding-right: 5em;
-    }
-
-    #giraf {
-        height: 25vh !important;
-    }
-
-    .fill {
-        position: relative;
-        padding: 1em; 
-        padding-left: 1.2em !important;
-        padding-right: 1.2em !important;
-        
-        margin-left: 2em;
-        font-weight: 700;
-        font-size: 15px;
-        letter-spacing: 2px;
-        color: $ACCENT_COLOR;
-        border: 2px $ACCENT_COLOR solid;
-        border-radius: 4px;
-        text-transform: uppercase;
-        outline: 0;
-        overflow:hidden;
-        background: none;
-        z-index: 1;
-        cursor: pointer;
-        transition:         0.08s ease-in;
-        -o-transition:      0.08s ease-in;
-        -ms-transition:     0.08s ease-in;
-        -moz-transition:    0.08s ease-in;
-        -webkit-transition: 0.08s ease-in;
-
-        :hover {
-            color: whitesmoke !important;
-        }
-
-        :before {
-            content: "";
-            position: absolute;
-            background: $ACCENT_COLOR;
-            bottom: 0;
-            left: 0;
-            right: 0;
-            top: 100%;
-            z-index: -1;
-            -webkit-transition: top 0.09s ease-in;
-        }
-
-        :hover:before {
-            top: 0;
-        }
-
-        > a {
-            text-decoration: none;
-        }
-    }
-}
-
-.underline {
-    margin: 0em 2em;
-    color: black;
-    font-family: "Poppins", sans-serif;
-    font-weight: 300;
-    font-size: large;
-    font-style: normal;
+/* highlighter-marker look instead of a plain underline */
+strong u {
     text-decoration: none;
+    background: linear-gradient(transparent 55%, rgba(217, 164, 65, 0.45) 55%);
+    padding: 0 3px;
+    border-radius: 3px;
+}
+
+:focus-visible {
+    outline: 3px solid var(--sky);
+    outline-offset: 3px;
+    border-radius: 8px;
+}
+
+main {
+    flex: 1;
+    overflow-x: clip; /* tilted photo backgrounds may poke past the screen edge on phones */
+}
+
+/* ---------- Buttons ---------- */
+
+.btn {
     position: relative;
-
-    :hover {
-        color: #000;
-    }
-
-    :focus, :hover {
-        color: black !important;
-        background-color: transparent;
-        text-decoration: none;
-    }
+    z-index: 2;
+    overflow: hidden;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.85em 1.5em;
+    border: 2px solid var(--berry);
+    border-radius: 999px;
+    font: 800 0.875rem/1 var(--font-body);
+    letter-spacing: 0.1em;
+    cursor: pointer;
+    transition: color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.navbar-brand {
-    font-family: "Poppins", sans-serif;
-    font-weight: 500;
-    font-size: x-large;
-    font-style: italic;
-}
-
-
-
-.link--herse {
-	font-family: freight-display-pro, serif;
-	font-size: 1.375rem;
-	font-weight: bold;
-}
-
-.link__graphic--arc {
-	top: 73%;
-	left: -23%;
-}
-
-.link__graphic--arc path {
-	stroke-dasharray: 1;
-	stroke-dashoffset: 1;
-	transition: stroke-dashoffset 0.4s cubic-bezier(0.7, 0, 0.3, 1);
-}
-
-.link:hover .link__graphic--arc path {
-	stroke-dashoffset: 0;
-	transition-timing-function: cubic-bezier(0.8, 1, 0.7, 1);
-	transition-duration: 0.3s;
-}
-  
-.underline::before {
+.btn::before {
     content: "";
     position: absolute;
-    display: block;
-    width: 100%;
-    height: 2px;
+    inset: 100% 0 0 0;
+    z-index: -1;
+    border-radius: inherit;
+    transition: top 0.2s ease-in;
+}
+
+.btn:hover::before,
+.btn:focus-visible::before {
+    top: 0;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn:active {
+    transform: translateY(1px);
+}
+
+.btn-solid {
+    background: var(--berry);
+    color: #fff;
+    box-shadow: 0 10px 22px -10px rgba(163, 49, 61, 0.7);
+}
+
+.btn-solid::before {
+    background: var(--paper);
+}
+
+.btn-solid:hover,
+.btn-solid:focus-visible {
+    color: var(--berry);
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--berry);
+}
+
+.btn-outline::before {
+    background: var(--berry);
+}
+
+.btn-outline:hover,
+.btn-outline:focus-visible {
+    color: #fff;
+}
+
+/* ---------- Header ---------- */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(253, 248, 241, 0.88);
+    backdrop-filter: saturate(1.4) blur(10px);
+    -webkit-backdrop-filter: saturate(1.4) blur(10px);
+    transition: box-shadow 0.25s ease;
+}
+
+.site-header.scrolled {
+    box-shadow: 0 1px 0 var(--line), 0 10px 30px -22px rgba(46, 42, 39, 0.45);
+}
+
+.header-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    min-height: 84px;
+    padding: 10px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--ink);
+    text-decoration: none;
+    font-family: var(--font-head);
+    font-weight: 600;
+    font-size: 1.5rem;
+    white-space: nowrap;
+}
+
+.brand:hover {
+    color: var(--ink);
+}
+
+.brand img {
+    width: 66px;
+    transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.brand:hover img {
+    transform: rotate(-8deg) scale(1.06);
+}
+
+.site-nav {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.site-nav a {
+    position: relative;
+    padding: 8px 14px;
+    color: var(--ink);
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 0.875rem;
+    letter-spacing: 0.1em;
+}
+
+/* little squiggle that draws itself under the hovered link */
+.site-nav a::after {
+    content: "";
+    position: absolute;
+    left: 14px;
+    right: 14px;
     bottom: 0;
-    left: 0;
-    background-color: #000;
+    height: 6px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='6' viewBox='0 0 16 6'%3E%3Cpath d='M0 3 Q4 0 8 3 T16 3' fill='none' stroke='%23d9a441' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") repeat-x 0 0 / 16px 6px;
     transform: scaleX(0);
+    transform-origin: left;
     transition: transform 0.3s ease;
 }
 
-.underline:hover::before {
+.site-nav a:hover::after,
+.site-nav a:focus-visible::after {
     transform: scaleX(1);
 }
 
-.button-container {
-    position: relative;
+.site-nav .btn {
+    margin-left: 12px;
 }
 
+.nav-toggle {
+    display: none;
+    width: 48px;
+    height: 48px;
+    padding: 12px;
+    border: 0;
+    border-radius: 14px;
+    background: var(--sun-soft);
+    cursor: pointer;
+}
 
-.svg-wrapper {
+.nav-toggle span {
+    display: block;
+    height: 2.5px;
+    margin: 5px 0;
+    border-radius: 2px;
+    background: var(--ink);
+    transition: transform 0.25s ease, opacity 0.2s ease;
+}
+
+@media (max-width: 959px) {
+    .nav-toggle {
+        display: block;
+    }
+
+    .site-nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 4px 24px 24px;
+        background: var(--cream);
+        box-shadow: 0 1px 0 var(--line), 0 20px 30px -24px rgba(46, 42, 39, 0.6);
+        visibility: hidden;
+        opacity: 0;
+        transform: translateY(-8px);
+        transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s;
+    }
+
+    .site-nav a {
+        padding: 14px 4px;
+        border-bottom: 1px solid var(--line);
+    }
+
+    .site-nav a::after {
+        display: none;
+    }
+
+    .site-nav .btn {
+        margin: 20px 0 0;
+        padding: 1em 1.5em;
+    }
+
+    .menu-open .site-nav {
+        visibility: visible;
+        opacity: 1;
+        transform: none;
+    }
+
+    .menu-open .nav-toggle span:nth-child(1) {
+        transform: translateY(7.5px) rotate(45deg);
+    }
+
+    .menu-open .nav-toggle span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-open .nav-toggle span:nth-child(3) {
+        transform: translateY(-7.5px) rotate(-45deg);
+    }
+
+    .brand {
+        font-size: 1.3rem;
+    }
+
+    .brand img {
+        width: 54px;
+    }
+}
+
+/* ---------- Sections ---------- */
+
+.section {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 24px;
+}
+
+.split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 80px;
+}
+
+.title {
+    margin: 0 0 0.7em;
+    font-family: var(--font-head);
+    font-weight: 600;
+    font-size: clamp(2.2rem, 4vw, 3rem);
+    line-height: 1.1;
+}
+
+/* wavy underline under every title */
+.title::after {
+    content: "";
+    display: block;
+    width: 72px;
+    height: 10px;
+    margin-top: 14px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='10' viewBox='0 0 24 10'%3E%3Cpath d='M1 5 Q7 0 12 5 T23 5' fill='none' stroke='%23d9a441' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") repeat-x 0 0 / 24px 10px;
+}
+
+#contact .title::after {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='10' viewBox='0 0 24 10'%3E%3Cpath d='M1 5 Q7 0 12 5 T23 5' fill='none' stroke='%237fb6ca' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+
+#betaling .title::after {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='10' viewBox='0 0 24 10'%3E%3Cpath d='M1 5 Q7 0 12 5 T23 5' fill='none' stroke='%23a3313d' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+
+.text p {
+    margin: 0;
+    color: var(--muted);
+}
+
+/* ---------- Photos ---------- */
+
+.photo {
+    position: relative;
+    margin: 0;
+}
+
+/* tilted colour block behind each photo */
+.photo::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 36px;
+    background: var(--sun-soft);
+    transform: rotate(-4deg) translate(-14px, 14px);
+    transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.photo:hover::before {
+    transform: rotate(-6deg) translate(-18px, 18px);
+}
+
+.photo img {
+    position: relative;
+    width: 100%;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+/* ---------- Home: soft yellow band with a wavy bottom edge ---------- */
+
+#home {
+    position: relative;
+    isolation: isolate;
+    padding-top: 56px;
+    padding-bottom: 120px;
+}
+
+#home::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    bottom: 0;
+    left: calc(50% - 50vw);
+    right: calc(50% - 50vw);
+    background: linear-gradient(180deg, var(--cream) 0%, var(--sun-soft) 22%);
+}
+
+#home::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    bottom: -1px;
+    left: calc(50% - 50vw);
+    right: calc(50% - 50vw);
+    height: 48px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='48' viewBox='0 0 240 48' preserveAspectRatio='none'%3E%3Cpath d='M0 24 C40 0 80 0 120 24 S200 48 240 24 V48 H0 Z' fill='%23fdf8f1'/%3E%3C/svg%3E") repeat-x 0 0 / 240px 48px;
+}
+
+.photo-portret::before {
+    background: var(--paper);
+}
+
+.photo-wachtzaal img {
+    max-height: 560px;
+    object-fit: cover;
+}
+
+.photo-wachtzaal::before {
+    background: var(--sky-soft);
+    transform: rotate(4deg) translate(14px, 14px);
+}
+
+.photo-wachtzaal:hover::before {
+    transform: rotate(6deg) translate(18px, 18px);
+}
+
+.split-reverse .photo::before {
+    background: #f6e1e1;
+    transform: rotate(3deg) translate(14px, 14px);
+}
+
+.split-reverse .photo:hover::before {
+    transform: rotate(5deg) translate(18px, 18px);
+}
+
+/* ---------- Afspraak: giraffe peeking from behind the button ---------- */
+
+.button-container {
+    position: relative;
+    justify-self: center;
+    padding-top: 250px; /* room for the fully stretched neck */
+}
+
+/* the giraffe only shows above the middle of the button, so it pops up from behind it */
+.giraf-clip {
+    position: absolute;
+    top: 0;
+    left: -80px;
+    right: -80px;
+    bottom: 27px; /* half the button height */
+    overflow: hidden;
+    pointer-events: none;
+}
+
+/* rest: the whole face peeks over the button; hover: the full neck stretches up (same timing as the original site) */
+#giraf {
+    position: absolute;
+    bottom: 0;
+    left: calc(50% + 6px);
+    height: 260px;
+    width: auto;
+    max-width: none;
+    transform: translateY(calc(100% - 145px));
+    transition: transform 0.75s ease-in;
+}
+
+.button-container:hover #giraf,
+.button-container:focus-within #giraf,
+.button-container.peek #giraf {
+    transform: translateY(40px); /* the slanted end of the neck must stay behind the button */
+    transition-duration: 0.2s;
+}
+
+.btnAfspraak {
+    font-size: 1rem;
+    padding: 1.1em 2em;
+}
+
+/* keep the button still so the giraffe stays tucked behind it */
+.btnAfspraak:hover,
+.btnAfspraak:active {
+    transform: none;
+}
+
+/* ---------- Map ---------- */
+
+.map {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    border-radius: var(--radius);
+    overflow: hidden;
+    background: var(--line);
+    box-shadow: var(--shadow);
+    border: 6px solid var(--paper);
+}
+
+.map iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* ---------- Footer + snail ---------- */
+
+.site-footer {
+    position: relative;
+    overflow: hidden;
+    margin-top: 40px;
+    padding: 32px 24px 84px;
+    background: var(--paper);
+    color: var(--muted);
+    font-size: 0.95rem;
+    text-align: center;
+    border-top: 1px solid var(--line);
+}
+
+/* the path the snail crawls on */
+.site-footer::after {
+    content: "";
     position: absolute;
     left: 0;
     right: 0;
     bottom: 0;
-    overflow: hidden; /* Hides the part of the SVG that sticks out */
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    z-index: 1; /* Ensures the SVG is below the button */
-    padding-top: 5%;
+    height: 10px;
+    background: var(--sun-soft);
 }
 
-#giraf {
-    padding-left: 8em;
-    height: 20vh;
-    transform: translate(0%, 35%);
-    transition: transform 0.75s ease-in;
-    // padding-top: 5vw;
+.site-footer a {
+    color: var(--ink);
 }
-
-.reset-transition {
-    transition-duration: 0.75s; /* Reset transition duration when button is not hovered */
-}
-
-.button-container:hover #giraf {
-    transform: translate(0%, -5%); /* Move the SVG up by adjusting the translateY value */
-}
-
-
-.button-container.hovered #giraf {
-    transition-duration: 0.2s; /* Transition duration when button is hovered */
-}
-
 
 .slak {
     position: absolute;
-    bottom: 0;
+    z-index: 1;
+    bottom: 4px;
     left: -100px; /* start just off-screen */
-    height: 50px; /* adjust based on your image size */
+    height: 54px;
+    width: auto;
     animation: crawl 20s linear infinite;
 }
 
 @keyframes crawl {
     from {
-        left: -100px; /* start just off-screen */
+        left: -100px;
     }
     to {
-        left: 100%; /* end just off-screen on the other side */
+        left: 100%;
+    }
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 859px) {
+    .section {
+        padding: 48px 20px;
+    }
+
+    .split {
+        grid-template-columns: 1fr;
+        gap: 48px;
+    }
+
+    /* text first, picture underneath (except the portrait on top) */
+    .split .text {
+        order: 1;
+    }
+
+    .split .photo,
+    .split .map,
+    .split .button-container {
+        order: 2;
+    }
+
+    #home {
+        padding-bottom: 88px;
+    }
+
+    #home .photo {
+        order: 0;
+        width: 92%;
+        margin: 0 auto;
+    }
+
+    #afspraak {
+        gap: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
     }
 }

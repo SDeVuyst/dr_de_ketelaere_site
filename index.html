@@ -3,174 +3,145 @@
 <html lang="nl">
     <head>
         <meta charset="utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <title>Kinderarts De Ketelaere</title>
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+        <meta name="theme-color" content="#fdf8f1">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="/stylesheets/main.css">
 
-        
         <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
         <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
         <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
         <link rel="manifest" href="/images/site.webmanifest">
 
         <script src="/js/book_popup.js"></script>
+
+        <!-- Google tag (gtag.js) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-DCGDZ5ENBP"></script>
+        <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-DCGDZ5ENBP');
+        </script>
     </head>
-
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DCGDZ5ENBP"></script>
-    <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-
-    gtag('config', 'G-DCGDZ5ENBP');
-    </script>
 
     <body>
 
-        <nav class="navbar navbar-expand-lg navbar-light bg-transparent">
-            <div class="container-fluid d-flex justify-content-between align-items-center">
-                <span class="navbar-brand"> 
-                    <img src="/images/slak.png" alt="Slak logo" width="70" class="d-inline-block align-text-center">
+        <header class="site-header">
+            <div class="header-inner">
+                <a class="brand" href="#home">
+                    <img src="/images/slak.png" alt="" width="400" height="293">
                     <span>Dr. De Ketelaere</span>
-                </span>
+                </a>
 
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarToggle" aria-controls="navbarToggle" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
+                <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menu openen">
+                    <span></span><span></span><span></span>
                 </button>
 
-                <div class="collapse navbar-collapse" id="navbarToggle">
-        
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item d-flex justify-content-center align-items-center">
-                        <a class="underline" href="#home">HOME</a>
-                    </li>
+                <nav class="site-nav" id="site-nav">
+                    <a href="#home">HOME</a>
+                    <a href="#contact">CONTACT</a>
+                    <a href="#betaling">BETALING</a>
+                    <a href="#google-map">LOCATIE</a>
+                    <button data-cal-link="drdeketelaere" class="btn btn-outline" type="button">AFSPRAAK MAKEN</button>
+                </nav>
+            </div>
+        </header>
 
-                    <li class="nav-item d-flex justify-content-center align-items-center">
-                        <a class="underline" href="#contact">CONTACT</a>
-                    </li>
-
-                    <li class="nav-item d-flex justify-content-center align-items-center">
-                        <a class="underline" href="#betaling">BETALING</a>
-                    </li>
-                    
-                    <li class="nav-item d-flex justify-content-center align-items-center">
-                        <a class="underline" href="#google-map">LOCATIE</a>
-                    </li>
-                    
-                    <li class="nav-item d-flex justify-content-center align-items-center">
-                        <button data-cal-link="drdeketelaere" id="afspraakbutton"><span id="afspraaka">AFSPRAAK MAKEN</span></button>
-                    </li>
+        <main>
+            <section id="home" class="section split">
+                <figure class="photo photo-portret">
+                    <img src="/images/portret.jpg" alt="Portret van dokter Veerle De Ketelaere" width="1296" height="972">
+                </figure>
+                <div class="text">
+                    <h2 class="title">Home</h2>
+                    <p>
+                        Ik ben Veerle De Ketelaere, algemeen kinderarts.<br>
+                        Ik haalde mijn artsendiploma aan de Vrije Universiteit Brussel, gevolgd door een specialisatie in de kindergeneeskunde in het UZ Jette, Sint-Pietersziekenhuis Brussel & het Universitair ziekenhuis te Chennai, India.
+                        Daarnaast volgde ik een bijkomende opleiding van 2 jaar op de dienst genetica en was ik daar mede verantwoordelijk voor de opvolging van baby's en kinderen geboren na IVF en ICSI-behandeling.
+                        Ik ben volledig geaccrediteerd, wat betekent dat ik het aantal vereiste bijscholingen per jaar volg.
+                        Daardoor ligt de terugbetaling hoger voor de patiënten.
+                    </p>
                 </div>
-            </div>
-        </nav>
+            </section>
 
-        <div id="home" class="row align-items-center">
-            <div class="col-md">   
-                <img class="img-fluid" src="/images/portret.jpg">      
-            </div>
-            <div class="col-md textcol">
-                <h2 class="title">Home</h2>
-                <p>
-                    Ik ben Veerle De Ketelaere, algemeen kinderarts.<br>
-                    Ik haalde mijn artsendiploma aan de Vrije Universiteit Brussel, gevolgd door een specialisatie in de kindergeneeskunde in het UZ Jette, Sint-Pietersziekenhuis Brussel & het Universitair ziekenhuis te Chennai, India.
-                    Daarnaast volgde ik een bijkomende opleiding van 2 jaar op de dienst genetica en was ik daar mede verantwoordelijk voor de opvolging van baby's en kinderen geboren na IVF en ICSI-behandeling.
-                    Ik ben volledig geaccrediteerd, wat betekent dat ik het aantal vereiste bijscholingen per jaar volg.
-                    Daardoor ligt de terugbetaling hoger voor de patiënten.
-                </p>
-            </div>
-        </div>
-
-        <hr class="my-3 mx-auto">
-
-        <div id="afspraak" class="row align-items-center">
-            <div class="col-md textcol">  
-                <h2 class="title">Afspraak</h2>
-                <p>
-                    Een raadpleging kan uitsluitend <strong><u>via afspraak</u></strong>.
-                    Een consultatie in de thuispraktijk kan u hier online boeken, gelieve 1 plaatsje per kind te reserveren.
-                    In geval van <strong><u>urgentie</u></strong> kan u bellen op <a href="tel:+32456775187">0456/77.51.87</a>.
-                    Het vaste telefoonnummer is buiten werking. In het weekend kan u de huisartsenwachtpost contacteren via <a href="tel:1733">1733</a>.
-                </p> 
-            </div>
-            <div class="button-container col-md mx-auto d-flex justify-content-center align-items-center">
-                <button data-cal-link="drdeketelaere" class="btnAfspraak">
-                    <span id="afspraaka">AFSPRAAK MAKEN</span>
-                </button>
-                <div class="svg-wrapper">
-                    <image id="giraf" class="reset-transition" src="/images/giraf.png">
+            <section id="afspraak" class="section split">
+                <div class="text">
+                    <h2 class="title">Afspraak</h2>
+                    <p>
+                        Een raadpleging kan uitsluitend <strong><u>via afspraak</u></strong>.
+                        Een consultatie in de thuispraktijk kan u hier online boeken, gelieve 1 plaatsje per kind te reserveren.
+                        In geval van <strong><u>urgentie</u></strong> kan u bellen op <a href="tel:+32456775187">0456/77.51.87</a>.
+                        Het vaste telefoonnummer is buiten werking. In het weekend kan u de huisartsenwachtpost contacteren via <a href="tel:1733">1733</a>.
+                    </p>
                 </div>
-            </div>
-        </div>
-
-        <hr class="my-3 mx-auto">
-        
-        <div id="contact" class="row align-items-center">
-            <div class="col-md">   
-                <img class="img-fluid" src="/images/wachtzaal.jpg">     
-            </div>
-            <div class="col-md textcol">
-                <h2 class="title">Contact</h2>
-                <p>
-                    Voor opvragen van <strong><u>resultaten</u></strong> kan u mailen naar <a href="mailto:kinderarts.deketelaere@gmail.com">kinderarts.deketelaere@gmail.com</a>.
-                    Gelieve naam en geboortedatum van uw kind te vermelden. Er wordt geen medisch advies verstrekt per mail.
-                    Indien u onlangs op raadpleging kwam en u heeft bijkomende vragen, mag u deze uiteraard wel via mail stellen. 
-                </p> 
-            </div>
-        </div>
-
-        <hr class="my-3 mx-auto" id="hr-line">
-
-        <div id="betaling" class="row align-items-center">
-            <div class="col-md align-text-center textcol">
-                <h2 class="title">Betaling</h2>
-                <p>
-                    Een consultatie kost €51,37, waarvan u €39,77 door het ziekenfonds wordt terugbetaald.
-                    Als u een vignetje van de mutualiteit meebrengt, reken ik enkel het remgeld van €12 aan.
-                    Informeer u zeker bij uw ziekenfonds naar de voorwaarden voor een verhoogde terugbetaling van de consultatie.
-                    Bepaalde mutualiteiten betalen het remgeld volledig terug tot de leeftijd van 6 jaar.
-                    Betalen kan uitsluitend via de bancontact app, payconiq, cash of overschrijving. Er is geen bancontact.
-                </p> 
-            </div>
-            <div class="col-md">   
-                <img class="img-fluid" src="/images/praktijk.jpg">  
-            </div>
-        </div>
-
-        <hr class="my-3 mx-auto">
-        
-        <div id="locatie" class="row align-items-center">
-            <div id="map" class="col-md mx-auto d-flex justify-content-center align-items-center">
-                <div id="google-map">
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d994.0901893281317!2d3.1396151703195785!3d51.109379499691464!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c34d20d74c5c7b%3A0xdfc8fee396a92f37!2sKinderarts%20De%20Ketelaere!5e0!3m2!1snl!2sbe!4v1716200071698!5m2!1snl!2sbe" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <div class="button-container">
+                    <div class="giraf-clip" aria-hidden="true">
+                        <img id="giraf" src="/images/giraf.png" alt="" width="244" height="600">
+                    </div>
+                    <button data-cal-link="drdeketelaere" class="btn btn-solid btnAfspraak" type="button">AFSPRAAK MAKEN</button>
                 </div>
-            </div>
-            <div class="col-md textcol">   
-                <h2 class="title">Locatie</h2>
-                <p>
-                   De thuisraadplegingen gaan door in de Torhoutsesteenweg 441, Zedelgem. Er zijn parkeerplaatsen voorzien.
-                </p> 
-            </div>
-            
-        </div>
-        
+            </section>
 
-        <footer class="text-center text-lg-start">
-          
-            <div class="text-center p-3">
+            <section id="contact" class="section split">
+                <figure class="photo photo-wachtzaal">
+                    <img src="/images/wachtzaal.jpg" alt="De wachtzaal" width="1287" height="1600" loading="lazy">
+                </figure>
+                <div class="text">
+                    <h2 class="title">Contact</h2>
+                    <p>
+                        Voor opvragen van <strong><u>resultaten</u></strong> kan u mailen naar <a href="mailto:kinderarts.deketelaere@gmail.com">kinderarts.deketelaere@gmail.com</a>.
+                        Gelieve naam en geboortedatum van uw kind te vermelden. Er wordt geen medisch advies verstrekt per mail.
+                        Indien u onlangs op raadpleging kwam en u heeft bijkomende vragen, mag u deze uiteraard wel via mail stellen.
+                    </p>
+                </div>
+            </section>
+
+            <section id="betaling" class="section split split-reverse">
+                <div class="text">
+                    <h2 class="title">Betaling</h2>
+                    <p>
+                        Een consultatie kost €51,37, waarvan u €39,77 door het ziekenfonds wordt terugbetaald.
+                        Als u een vignetje van de mutualiteit meebrengt, reken ik enkel het remgeld van €12 aan. In het weekend bedraagt het remgeld vanaf zaterdagmiddag €18.
+                        Informeer u zeker bij uw ziekenfonds naar de voorwaarden voor een verhoogde terugbetaling van de consultatie.
+                        Bepaalde mutualiteiten betalen het remgeld volledig terug tot de leeftijd van 6 jaar.
+                        Betalen kan uitsluitend via de bancontact app, payconiq, cash of overschrijving. Er is geen bancontact.
+                    </p>
+                </div>
+                <figure class="photo">
+                    <img src="/images/praktijk.jpg" alt="De praktijk" width="1600" height="1067" loading="lazy">
+                </figure>
+            </section>
+
+            <section id="locatie" class="section split">
+                <div id="google-map" class="map">
+                    <iframe title="Kaart: Kinderarts De Ketelaere, Torhoutsesteenweg 441, Zedelgem" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d994.0901893281317!2d3.1396151703195785!3d51.109379499691464!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c34d20d74c5c7b%3A0xdfc8fee396a92f37!2sKinderarts%20De%20Ketelaere!5e0!3m2!1snl!2sbe!4v1716200071698!5m2!1snl!2sbe" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <div class="text">
+                    <h2 class="title">Locatie</h2>
+                    <p>
+                       De thuisraadplegingen gaan door in de Torhoutsesteenweg 441, Zedelgem. Er zijn parkeerplaatsen voorzien.
+                    </p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div>
               Gemaakt door
-              <a class="text-dark" href="https://github.com/SDeVuyst">Silas De Vuyst</a>
-              • Tekeningen door Ariane Aertssen 
-              • Deze website is 
-              <a class="text-dark" href="https://github.com/SDeVuyst/dr_de_ketelaere_site">Open Source!</a>
+              <a href="https://github.com/SDeVuyst">Silas De Vuyst</a>
+              • Tekeningen door Ariane Aertssen
+              • Deze website is
+              <a href="https://github.com/SDeVuyst/dr_de_ketelaere_site">Open Source!</a>
             </div>
-            <img class="slak" src="images/slak.png" alt="snail" />
+            <img class="slak" src="/images/slak.png" alt="" width="400" height="293">
         </footer>
 
-          <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.7.1/jquery.min.js" type="text/javascript"></script>
-          <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
-          <script src="/js/main.js"></script>
+        <script src="/js/main.js"></script>
     </body>
 </html>
